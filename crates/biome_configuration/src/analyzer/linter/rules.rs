@@ -759,6 +759,7 @@ pub enum RuleName {
     UseFragmentSyntax,
     UseGenericFontNames,
     UseGetterReturn,
+    UseGithubActionsPinnedRef,
     UseGithubActionsWorkflowJobName,
     UseGithubActionsWorkflowName,
     UseGithubActionsWorkflowScopedPermissions,
@@ -1667,6 +1668,7 @@ impl RuleName {
             Self::UseFragmentSyntax => "useFragmentSyntax",
             Self::UseGenericFontNames => "useGenericFontNames",
             Self::UseGetterReturn => "useGetterReturn",
+            Self::UseGithubActionsPinnedRef => "useGithubActionsPinnedRef",
             Self::UseGithubActionsWorkflowJobName => "useGithubActionsWorkflowJobName",
             Self::UseGithubActionsWorkflowName => "useGithubActionsWorkflowName",
             Self::UseGithubActionsWorkflowScopedPermissions => {
@@ -2577,6 +2579,7 @@ impl RuleName {
             Self::UseFragmentSyntax => RuleGroup::Style,
             Self::UseGenericFontNames => RuleGroup::A11y,
             Self::UseGetterReturn => RuleGroup::Suspicious,
+            Self::UseGithubActionsPinnedRef => RuleGroup::Nursery,
             Self::UseGithubActionsWorkflowJobName => RuleGroup::Nursery,
             Self::UseGithubActionsWorkflowName => RuleGroup::Nursery,
             Self::UseGithubActionsWorkflowScopedPermissions => RuleGroup::Nursery,
@@ -3492,6 +3495,7 @@ impl std::str::FromStr for RuleName {
             "useFragmentSyntax" => Ok(Self::UseFragmentSyntax),
             "useGenericFontNames" => Ok(Self::UseGenericFontNames),
             "useGetterReturn" => Ok(Self::UseGetterReturn),
+            "useGithubActionsPinnedRef" => Ok(Self::UseGithubActionsPinnedRef),
             "useGithubActionsWorkflowJobName" => Ok(Self::UseGithubActionsWorkflowJobName),
             "useGithubActionsWorkflowName" => Ok(Self::UseGithubActionsWorkflowName),
             "useGithubActionsWorkflowScopedPermissions" => {
