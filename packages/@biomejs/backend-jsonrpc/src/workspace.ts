@@ -4437,6 +4437,11 @@ export interface Nursery {
 	 */
 	useGithubActionsWorkflowName?: UseGithubActionsWorkflowNameConfiguration;
 	/**
+	 * Disallow permissions: write-all and permissions: read-all in GitHub Actions workflows.
+	 * See https://biomejs.dev/linter/rules/use-github-actions-workflow-scoped-permissions
+	 */
+	useGithubActionsWorkflowScopedPermissions?: UseGithubActionsWorkflowScopedPermissionsConfiguration;
+	/**
 	 * Require a name for the steps of GitHub Actions workflows.
 	 * See https://biomejs.dev/linter/rules/use-github-actions-workflow-step-name
 	 */
@@ -7526,6 +7531,9 @@ export type UseGithubActionsWorkflowJobNameConfiguration =
 	RulePlainConfiguration | RuleWithUseGithubActionsWorkflowJobNameOptions;
 export type UseGithubActionsWorkflowNameConfiguration =
 	RulePlainConfiguration | RuleWithUseGithubActionsWorkflowNameOptions;
+export type UseGithubActionsWorkflowScopedPermissionsConfiguration =
+	| RulePlainConfiguration
+	| RuleWithUseGithubActionsWorkflowScopedPermissionsOptions;
 export type UseGithubActionsWorkflowStepNameConfiguration =
 	RulePlainConfiguration | RuleWithUseGithubActionsWorkflowStepNameOptions;
 export type UseGlobalRegexInMatchAllConfiguration =
@@ -11140,6 +11148,10 @@ export interface RuleWithUseGithubActionsWorkflowNameOptions {
 	level: RulePlainConfiguration;
 	options?: UseGithubActionsWorkflowNameOptions;
 }
+export interface RuleWithUseGithubActionsWorkflowScopedPermissionsOptions {
+	level: RulePlainConfiguration;
+	options?: UseGithubActionsWorkflowScopedPermissionsOptions;
+}
 export interface RuleWithUseGithubActionsWorkflowStepNameOptions {
 	level: RulePlainConfiguration;
 	options?: UseGithubActionsWorkflowStepNameOptions;
@@ -14555,6 +14567,7 @@ export interface UseFencedCodeLanguageOptions {
 export type UseFlatMathMinMaxOptions = {};
 export type UseGithubActionsWorkflowJobNameOptions = {};
 export type UseGithubActionsWorkflowNameOptions = {};
+export type UseGithubActionsWorkflowScopedPermissionsOptions = {};
 export type UseGithubActionsWorkflowStepNameOptions = {};
 export type UseGlobalRegexInMatchAllOptions = {};
 export type UseGlobalRegexInReplaceAllOptions = {};
@@ -16753,6 +16766,7 @@ export type Category =
 	| "lint/nursery/useGithubActionsWorkflowName"
 	| "lint/nursery/useGithubActionsWorkflowJobName"
 	| "lint/nursery/useGithubActionsWorkflowStepName"
+	| "lint/nursery/useGithubActionsWorkflowScopedPermissions"
 	| "lint/nursery/useGlobalRegexInMatchAll"
 	| "lint/nursery/useGlobalRegexInReplaceAll"
 	| "lint/nursery/useImportRestrictions"
